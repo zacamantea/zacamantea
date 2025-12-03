@@ -12,7 +12,7 @@ I am currently working on a Proxmox cluster with Docker services, Linux servers,
 
 My main tools are Proxmox, Docker, Linux, Tailscale, and networking utilities.
 
-You can reach me at zacamantea@gmaikl.com or on LinkedIn.
+You can reach me at zacamantea@gmail.com or on LinkedIn.
 <!--
 **zacamantea/zacamantea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
