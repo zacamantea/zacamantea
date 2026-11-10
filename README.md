@@ -6,7 +6,11 @@ Information Technology student @GMU focused on systems, networking, and infrastr
 
 I enjoy building and documenting real world home lab projects and apply what I learn in college to production style environments.
 
-I am currently working on a Proxmox cluster with Docker services, Linux servers, secure remote access, and network labs.
+## What I'm working on
+- **A production-style Proxmox homelab:** TrueNAS storage, self-hosted photos, game servers, two public sites behind Cloudflare Tunnels, nightly deduplicated backups with weekly restore tests. Documented in [Building-a-Homelab](https://github.com/zacamantea/Building-a-Homelab)
+- **A custom monitoring and admin dashboard:** health checks, Telegram alerts, one-click patching, backup status, and browser terminals with AI agents per server
+- **Network isolation and remote access:** per-guest firewalling and Tailscale-only access, with alerts on any lateral-movement attempt
+- **Self-hosted AI experiments** on a GPU container kept off the home network
 
 My main tools are Proxmox, Docker, Linux, Tailscale, and networking utilities.
 
